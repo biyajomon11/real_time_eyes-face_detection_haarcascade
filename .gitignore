@@ -1,0 +1,10 @@
+eye.py
+face_detection.py
+face_eye_detection.py
+face_detection1.py
+face.jpg
+face2.jpeg
+face3.jpeg
+
+__pycache__/
+*.pyc
